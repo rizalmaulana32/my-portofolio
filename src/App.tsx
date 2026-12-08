@@ -325,7 +325,7 @@ const Portfolio = () => {
             <div className="grid md:grid-cols-2 gap-12">
               <div className="space-y-6">
                 <p className="text-gray-300 leading-relaxed text-justify">
-                  I’m a passionate Full-Stack Developer with 3 years of
+                  I’m a passionate Full-Stack Developer with 4 years of
                   experience building scalable and efficient web applications.
                   My expertise lies in working with end-to-end JavaScript
                   frameworks, including React, Node.js, and Express, along with
@@ -372,7 +372,7 @@ const Portfolio = () => {
               </div>
               <div className="grid grid-cols-2 gap-4">
                 <div className="p-6 bg-gray-800 rounded-lg">
-                  <h3 className="text-4xl font-bold mb-2">3+</h3>
+                  <h3 className="text-4xl font-bold mb-2">4+</h3>
                   <p className="text-gray-300">Years of Experience</p>
                 </div>
                 <div className="p-6 bg-gray-800 rounded-lg">
@@ -453,7 +453,31 @@ const Portfolio = () => {
                 <h3 className="text-2xl font-bold mb-6">Experience</h3>
                 <div className="space-y-6">
                   <div className="p-6 bg-gray-800 rounded-lg">
-                    <span className="text-emerald-400">July 2023 - Present</span>
+                    <span className="text-emerald-400">
+                      March 2025 - Present
+                    </span>
+                    <h4 className="text-xl font-bold mt-2">
+                      Fullstack Web Developer (Fulltime)
+                    </h4>
+                    <p className="text-gray-300">
+                      PT Rahadhyan International Capital Haven, Bandung, West Java
+                    </p>
+                  </div>
+                  <div className="p-6 bg-gray-800 rounded-lg">
+                    <span className="text-emerald-400">
+                      November 2025 - November 2026
+                    </span>
+                    <h4 className="text-xl font-bold mt-2">
+                      Chrome Extension &amp; Fullstack Developer (Freelance)
+                    </h4>
+                    <p className="text-gray-300">
+                      NeoTechPark, Shinagawa-ku, Tokyo, Japan
+                    </p>
+                  </div>
+                  <div className="p-6 bg-gray-800 rounded-lg">
+                    <span className="text-emerald-400">
+                      July 2023 - August 2025
+                    </span>
                     <h4 className="text-xl font-bold mt-2">
                       Web Developer (Fulltime)
                     </h4>

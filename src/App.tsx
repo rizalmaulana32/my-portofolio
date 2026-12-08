@@ -30,7 +30,8 @@ const Portfolio = () => {
 
   useEffect(() => {
     const observerOptions = {
-      threshold: 0.3,
+      // 0 so that sections much taller than the screen can still be revealed
+      threshold: 0,
       rootMargin: "-20% 0px -20% 0px",
     };
 
@@ -334,9 +335,6 @@ const Portfolio = () => {
                   industry trends, I take pride in writing high-quality,
                   well-documented code that drives business success.
                 </p>
-                <p className="text-gray-300 leading-relaxed text-justify">
-                  Let me know if you want to tweak anything! 🚀
-                </p>
                 <div className="grid grid-cols-2 gap-4">
                   <div>
                     <h3 className="font-bold mb-2">Name:</h3>
@@ -447,7 +445,7 @@ const Portfolio = () => {
                 <h3 className="text-2xl font-bold mb-6">Experience</h3>
                 <div className="space-y-6">
                   <div className="p-6 bg-gray-800 rounded-lg">
-                    <span className="text-emerald-400">July 202 - Present</span>
+                    <span className="text-emerald-400">July 2023 - Present</span>
                     <h4 className="text-xl font-bold mt-2">
                       Web Developer (Fulltime)
                     </h4>
@@ -536,7 +534,7 @@ const Portfolio = () => {
                     alt={item.title}
                     className="w-full h-64 object-cover object-top"
                   />
-                  <div className="absolute inset-0 bg-black bg-opacity-75 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                  <div className="absolute inset-0 bg-black/75 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center [@media(hover:none)]:top-auto [@media(hover:none)]:py-3 [@media(hover:none)]:opacity-100">
                     <div className="text-center">
                       <h3 className="text-xl font-bold mb-2">{item.title}</h3>
                       <p className="text-emerald-400">{item.category}</p>
@@ -565,9 +563,6 @@ const Portfolio = () => {
                   <p className="text-gray-300">
                     Feel free to reach out for collaborations or just a friendly
                     hello!
-                  </p>
-                  <p className="text-gray-300">
-                    Let me know if you want to tweak anything! 🚀
                   </p>
                 </div>
                 <div className="space-y-4">

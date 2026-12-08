@@ -4,7 +4,7 @@ This file is part of the target project contract. It holds verified, non-sensiti
 
 - traceability_class: `client_safe`
 - verified_on: `2026-12-08`
-- verified_at_commit: `d70d3d7`
+- verified_at_commit: branch `fix/visible-bugs`, based on `d70d3d7`
 - documentation_discovery: no project documentation found beyond the default Vite template `README.md`; the owner confirmed that no other reference material is available.
 
 ## Project Purpose And Boundary
@@ -56,13 +56,13 @@ This file is part of the target project contract. It holds verified, non-sensiti
 
 ## Client-Safe Constraints
 
-- known_project_constraints (checked in headless Chromium against a production build):
-  - Sections can stay invisible on small screens. A section is shown only when 30% of it is inside the middle 60% of the viewport, which a section taller than about two viewports cannot reach. At 360x640, "What I Do", "Resume" and "Portfolio" never appeared; at 390x844, "Portfolio" never appeared. Evidence: observer options in `src/App.tsx`.
-  - The portfolio hover overlay is solid black and hides the project image. `bg-opacity-*` classes have no effect in Tailwind CSS 4; the same applies to the navigation bars. Evidence: `src/App.tsx`.
+- known_project_constraints:
   - `gh-pages` is not declared in `package.json`, so it is absent after `npm ci` and `npm run deploy` has no local tool to run.
+- display_behaviour (`src/App.tsx`):
+  - sections fade in as soon as they enter the middle 60% of the viewport, at any section height
+  - portfolio captions appear on hover with a 75% black overlay; on devices without hover they stay visible as a bottom band
+  - navigation bars use `bg-opacity-95`, which has no effect in Tailwind CSS 4, so they render solid
 - content_issues (`src/App.tsx`):
-  - an experience date reads "July 202 - Present"
-  - the sentence "Let me know if you want to tweak anything!" appears in both the About and Contact sections
   - age and years of experience are fixed text
 - performance_and_maintenance:
   - `profile.jpg` is about 3.9 MB and `bg.png` about 1.4 MB in the build

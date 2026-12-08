@@ -4,7 +4,7 @@ This file is part of the target project contract. It holds verified, non-sensiti
 
 - traceability_class: `client_safe`
 - verified_on: `2026-12-08`
-- verified_at_commit: branch `fix/visible-bugs`, based on `d70d3d7`
+- verified_at_commit: `main`, based on `d70d3d7`
 - documentation_discovery: no project documentation found beyond the default Vite template `README.md`; the owner confirmed that no other reference material is available.
 
 ## Project Purpose And Boundary
@@ -16,8 +16,7 @@ This file is part of the target project contract. It holds verified, non-sensiti
 - in_scope_systems:
   - static frontend only
 - verified_unknowns:
-  - how the published `gh-pages` branch was last built and whether it matches `main`
-  - the live site was not checked
+  - the live site was not opened; on 2026-12-08 the `gh-pages` branch file names matched a build of `d70d3d7`
 
 ## Stack And Local Commands
 
@@ -32,7 +31,7 @@ This file is part of the target project contract. It holds verified, non-sensiti
 | Build command | `npm run build` (type check and bundle passed) | `package.json` |
 | Lint command | `npm run lint` (passed) | `eslint.config.js` |
 | Run command | `npm run dev` (not run during verification) | `package.json` |
-| Deploy command | `npm run deploy` (see constraints) | `package.json` |
+| Deploy command | `npm run deploy` (builds, then publishes `dist` to the `gh-pages` branch; checked with `--no-push`) | `package.json` |
 
 ## Public System Map
 
@@ -56,8 +55,6 @@ This file is part of the target project contract. It holds verified, non-sensiti
 
 ## Client-Safe Constraints
 
-- known_project_constraints:
-  - `gh-pages` is not declared in `package.json`, so it is absent after `npm ci` and `npm run deploy` has no local tool to run.
 - display_behaviour (`src/App.tsx`):
   - sections fade in as soon as they enter the middle 60% of the viewport, at any section height
   - portfolio captions appear on hover with a 75% black overlay; on devices without hover they stay visible as a bottom band

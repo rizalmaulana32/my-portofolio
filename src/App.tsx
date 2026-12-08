@@ -20,6 +20,7 @@ import wg from "./assets/portos/wg.jpg";
 import kominfo from "./assets/portos/kominfo.png";
 import taldio from "./assets/portos/taldio.png";
 import pega from "./assets/portos/pega.jpg";
+import autoaipro from "./assets/portos/autoaipro.webp";
 
 const Portfolio = () => {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
@@ -69,6 +70,11 @@ const Portfolio = () => {
 
   // Sample portfolio items
   const portfolioItems = [
+    {
+      title: "Auto Input Pro - Property Management System",
+      image: autoaipro,
+      category: "Web Developer",
+    },
     {
       title: "Jawa Timur Park Distribution Centre",
       image: jtpdc,

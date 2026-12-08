@@ -22,3 +22,14 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# BEGIN MASTER-SCAFFOLD-INTERNAL-STATE
+artifacts/shared/ACTIVE_CONTEXT.md
+artifacts/shared/CONTRIBUTOR_LOG.md
+artifacts/shared/AI_ROUTING_LOG.md
+artifacts/shared/handoffs/
+artifacts/shared/scaffold-updates/
+artifacts/shared/*-lifecycle-state*
+artifacts/shared/*-routing-metadata*
+artifacts/shared/*-process-state*
+# END MASTER-SCAFFOLD-INTERNAL-STATE

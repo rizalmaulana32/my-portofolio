@@ -62,7 +62,7 @@ This file is part of the target project contract. It holds verified, non-sensiti
 - content_issues (`src/App.tsx`):
   - age and years of experience are fixed text
 - performance_and_maintenance:
-  - `profile.jpg` is about 3.9 MB and `bg.png` about 1.4 MB in the build
+  - images are pre-sized: `src/assets/profile.jpg` about 70 KB, `src/assets/bg.webp` about 320 KB, `public/profile.jpg` (favicon) about 6 KB
   - `npm audit --omit=dev` reported 6 advisories (5 high, 1 moderate) on 2026-12-08, in build tooling packages
 - suggested_scan_paths:
   - layout, behaviour and content: `src/App.tsx`

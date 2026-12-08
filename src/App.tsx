@@ -12,7 +12,7 @@ import {
   Download,
 } from "lucide-react";
 import profile from "./assets/profile.jpg";
-import bg from "./assets/bg.png";
+import bg from "./assets/bg.webp";
 import cv from "./assets/cv.pdf";
 import jtpdc from "./assets/portos/jtpdc.png";
 import voffice from "./assets/portos/voffice.jpg";

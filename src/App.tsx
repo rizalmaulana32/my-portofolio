@@ -20,6 +20,7 @@ import wg from "./assets/portos/wg.jpg";
 import kominfo from "./assets/portos/kominfo.png";
 import taldio from "./assets/portos/taldio.png";
 import pega from "./assets/portos/pega.jpg";
+import autoaipro from "./assets/portos/autoaipro.webp";
 
 const Portfolio = () => {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
@@ -69,6 +70,13 @@ const Portfolio = () => {
 
   // Sample portfolio items
   const portfolioItems = [
+    {
+      title: "Auto Input Pro",
+      image: autoaipro,
+      category: "Web Developer",
+      description:
+        "Japanese real estate project with a Chrome web scraper that collects property data and auto-fills listing sites.",
+    },
     {
       title: "Jawa Timur Park Distribution Centre",
       image: jtpdc,
@@ -535,9 +543,14 @@ const Portfolio = () => {
                     className="w-full h-64 object-cover object-top"
                   />
                   <div className="absolute inset-0 bg-black/75 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center [@media(hover:none)]:top-auto [@media(hover:none)]:py-3 [@media(hover:none)]:opacity-100">
-                    <div className="text-center">
+                    <div className="text-center px-4">
                       <h3 className="text-xl font-bold mb-2">{item.title}</h3>
                       <p className="text-emerald-400">{item.category}</p>
+                      {item.description && (
+                        <p className="text-sm text-gray-300 mt-2">
+                          {item.description}
+                        </p>
+                      )}
                     </div>
                   </div>
                 </div>
